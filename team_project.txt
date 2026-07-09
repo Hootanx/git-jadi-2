@@ -1,3 +1,7 @@
 Team Project
 Version 1.0
+<<<<<<< HEAD
 Feature B implemented
+=======
+Feature A implemented
+>>>>>>> a2cda04 (avaleih)
